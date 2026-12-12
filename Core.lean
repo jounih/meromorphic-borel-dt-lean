@@ -1,0 +1,4 @@
+import UniversalBorelCoreCert
+namespace MeromorphicBorel
+export UniversalBorel (unique_rep_inductive zariski_dense_tail_poly vandermonde_span_kills_form)
+end MeromorphicBorel
